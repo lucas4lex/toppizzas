@@ -4,22 +4,22 @@
 <hr>
 
 <p>
-Entre em contato conosco! Preencha o formulário abaixo com seus dados
-e sua mensagem. Nossa equipe retornará assim que possível.
+Entre em contato conosco! Preencha o formul&aacute;rio abaixo com seus dados
+e sua mensagem. Nossa equipe retornar&aacute; assim que poss&iacute;vel.
 </p>
 
 <table width="100%" cellpadding="10" cellspacing="0">
 <tr>
 
-    <!-- FORMULÁRIO -->
+    <!-- FORMUL&Aacute;RIO -->
     <td width="70%" valign="top">
 
-        <form method="post" action="index.php">
+        <form method="post" action="index.html">
 
             <table width="100%" cellpadding="8" cellspacing="0">
 
-                <tr bgcolor="#FF0000">
-                    <td colspan="2"><b>FORMULÁRIO DE CONTATO</b></td>
+                <tr bgcolor="#B9BB59">
+                    <td colspan="2"><b>FORMUL&Aacute;RIO DE CONTATO</b></td>
                 </tr>
 
                 <tr>
@@ -51,8 +51,8 @@ e sua mensagem. Nossa equipe retornará assim que possível.
                     <td>
                         <select name="assunto" class="form-control" required>
                             <option value="">Selecione um assunto</option>
-                            <option value="Informações">Informações</option>
-                            <option value="Orçamento">Orçamento</option>
+                            <option value="InformaÃ§Ãµes">Informa&ccedil;&otilde;es</option>
+                            <option value="OrÃ§amento">Or&ccedil;amento</option>
                             <option value="Suporte">Suporte</option>
                             <option value="Parcerias">Parcerias</option>
                             <option value="Outros">Outros</option>
@@ -72,7 +72,7 @@ e sua mensagem. Nossa equipe retornará assim que possível.
                 <tr>
                     <td colspan="2">
                         <input type="checkbox" name="privacidade" value="1" required>
-                        Li e concordo com a política de privacidade.
+                        Li e concordo com a pol&iacute;tica de privacidade.
                     </td>
                 </tr>
 
@@ -101,17 +101,18 @@ e sua mensagem. Nossa equipe retornará assim que possível.
         <h3>Infelizmente, estamos offline!</h3>
 
         <p>
-            No momento, nossa equipe não está disponível para atendimento
+            No momento, nossa equipe n&atilde;o est&aacute; dispon&iacute;vel para atendimento
             online pelo MSN.
         </p>
 
         <p>
-            Mas não se preocupe! Envie sua mensagem pelo formulário ao lado.
-            Retornaremos assim que possível.
+            Mas n&atilde;o se preocupe! Envie sua mensagem pelo formul&aacute;rio ao lado.
+            Retornaremos assim que poss&iacute;vel.
         </p>
 
     </td>
 
 </tr>
 </table>
+
 <? include ("include/rodape.php"); ?>
