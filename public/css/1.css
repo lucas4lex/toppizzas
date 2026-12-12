@@ -1,0 +1,79 @@
+/* CONFIGURAÃ‡Ã•ES GERAIS */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial;
+    background: url("bg.jpg");
+    font-size: 13px;
+    margin: 0;
+}
+
+/* CONTEÃšDO */
+.BANNER1 {
+    background: linear-gradient(to bottom, #FF0000, #800000) !important;
+    color: #fff;
+    width: 970px;
+    max-width: 970px;
+}
+
+.BANNER1 a {
+    color: #FFF;
+    min-width: 50px;
+    text-decoration: none;
+}
+
+.BANNER2 {
+    background: linear-gradient(to bottom, #800000, #FF0000) !important;
+    color: #fff;
+    width: 970px;
+    max-width: 970px;
+    height: 93px;
+    vertical-align: bottom;
+}
+.BANNER2 SPAN {
+    color: #FF8080;
+    -webkit-text-stroke: 1px #000;
+}
+.BANNER2 img {
+    width:450px;
+    height: 93px;
+}
+
+.MEIO {
+    background: #fff;
+    color: #000;
+    padding: 10px 19px 10px 19px;
+    border-left: 10px solid #FF0000;
+    border-right: 10px solid #FF0000;
+    width: 970px;
+    max-width: 970px;
+    text-align: left;
+}
+
+.RODAPE {
+    background: #FF0000;
+    color: #fff;
+    text-align: center;
+    width: 970px;
+    max-width: 970px;
+}
+
+/* PLANOS DE HOSPEDAGEM */
+.plano-hospedar {
+    background: #FF0000;
+    color: #fff;
+    border: 3px solid #000;
+    text-align:center;
+    width: 33%;
+}
+
+/* TÃTULOS */
+h1 {
+    color: #FF0000;
+}
+
+h2 {
+    color: #800000;
+}
